@@ -4,5 +4,8 @@
   "scripts": {
     "start": "node index.js",
     "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.8"
   }
 }

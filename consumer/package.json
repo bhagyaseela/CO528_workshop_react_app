@@ -1,0 +1,10 @@
+{
+  "name": "consumer",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.8"
+  }
+}
